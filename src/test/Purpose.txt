@@ -1,0 +1,9 @@
+src/test:
+
+1. This is where we maintain all the test cases
+2. THis is where we execute the test cases and setup the required configurations
+
+Under src/main we have two more sub packages:
+
+1. java --> This is where we maintain all the code files
+2. resources --> This is where we maintain all the non-coding files like .html or .xls files etc....

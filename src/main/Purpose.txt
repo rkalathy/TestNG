@@ -1,0 +1,10 @@
+src/main :
+
+1. It is used to maintain the generic code of the project
+2. We maintain all the required utilities for the project
+3. Important component for framework design
+
+Under src/main we have two more sub packages:
+
+1. java --> This is where we maintain all the code files
+2. resources --> This is where we maintain all the non-coding files like .html or .xls files etc....
