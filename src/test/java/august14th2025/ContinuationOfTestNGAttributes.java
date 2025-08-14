@@ -34,23 +34,21 @@ public class ContinuationOfTestNGAttributes {
     //expectedExceptions --> We know that a particular test case is failing because of certain exception. we are indicating at the run time that
     //this is a known failure for me. Mark this test case as passed since it's a known failure
 
-    @Test(description = "Fifth Test Case",testName = "TC-005",suiteName = "Regression",invocationCount = 10, invocationTimeOut = 3000)
-    public void fifthTestCase() throws InterruptedException
-    {
+    @Test(description = "Fifth Test Case", testName = "TC-005", suiteName = "Regression", invocationCount = 10, invocationTimeOut = 3000)
+    public void fifthTestCase() throws InterruptedException {
         //If the test cases are not completed within the given time, it throws ThreadTimeOutException
         System.out.println("Fifth Test Case");
         Thread.sleep(1000); //Pausing my execution for 3 seconds
     }
 
-    @Test(description = "First Test Case",testName = "TC-001",suiteName = "Smoke",timeOut = 2000)
-    public void firstTestCase() throws InterruptedException
-    {
+    @Test(description = "First Test Case", testName = "TC-001", suiteName = "Smoke", timeOut = 2000)
+    public void firstTestCase() throws InterruptedException {
         //Since the test case is not completed within 2 secs, it will throw ThreadTimeOutException
         System.out.println("This is my first test case");
         Thread.sleep(5000);
     }
 
-    @Test(description = "Second Test Case",testName = "TC-002",suiteName = "Regression",expectedExceptions = RuntimeException.class)
+    @Test(description = "Second Test Case", testName = "TC-002", suiteName = "Regression", expectedExceptions = RuntimeException.class)
     public void secondTestCase() {
         System.out.println("This is my second test case");
         throw new RuntimeException("Failed Scenario");
@@ -58,13 +56,13 @@ public class ContinuationOfTestNGAttributes {
 
     //When we are using dependsOnMethods --> We need to pass the test method name
     //If the dependant test case is failing, then the current test case will be ignored
-    @Test(description = "Third Test Case",testName = "TC-003",suiteName = "Sanity",dependsOnMethods = "secondTestCase",alwaysRun = true)
+    @Test(description = "Third Test Case", testName = "TC-003", suiteName = "Sanity", dependsOnMethods = "secondTestCase", alwaysRun = true)
     public void thirdTestCase() {
         System.out.println("This is my third test case");
     }
 
     //If the method name passed in dependsOnMethods attribute does not exist in the current suite, then it blocks the execution of whole test suite
-    @Test(description = "Fourth Test Case",testName = "TC-004",suiteName = "Smoke",dependsOnMethods = "luckyMethods",ignoreMissingDependencies = true)
+    @Test(description = "Fourth Test Case", testName = "TC-004", suiteName = "Smoke", dependsOnMethods = "luckyMethods", ignoreMissingDependencies = true)
     public void fourthTestCase() {
         System.out.println("This is my fourth test case");
     }
