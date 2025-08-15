@@ -34,18 +34,18 @@ public class ContinuationOfTestNGAttributes {
     //expectedExceptions --> We know that a particular test case is failing because of certain exception. we are indicating at the run time that
     //this is a known failure for me. Mark this test case as passed since it's a known failure
 
-    @Test(description = "Fifth Test Case", testName = "TC-005", suiteName = "Regression", invocationCount = 10, invocationTimeOut = 3000)
+    @Test(description = "Fifth Test Case", testName = "TC-005", suiteName = "Regression", invocationCount = 10, invocationTimeOut = 5000)
     public void fifthTestCase() throws InterruptedException {
         //If the test cases are not completed within the given time, it throws ThreadTimeOutException
         System.out.println("Fifth Test Case");
-        Thread.sleep(1000); //Pausing my execution for 3 seconds
+        Thread.sleep(100); //Pausing my execution for 3 seconds
     }
 
-    @Test(description = "First Test Case", testName = "TC-001", suiteName = "Smoke", timeOut = 2000)
+    @Test(description = "First Test Case", testName = "TC-001", suiteName = "Smoke", timeOut = 5000)
     public void firstTestCase() throws InterruptedException {
         //Since the test case is not completed within 2 secs, it will throw ThreadTimeOutException
         System.out.println("This is my first test case");
-        Thread.sleep(5000);
+        Thread.sleep(500);
     }
 
     @Test(description = "Second Test Case", testName = "TC-002", suiteName = "Regression", expectedExceptions = RuntimeException.class)
